@@ -1,0 +1,14 @@
+[
+  { "query": "fix a hole in a tyre", "relevant": ["punctures.md"] },
+  { "query": "chain keeps jumping", "relevant": ["gears.md"] },
+  { "query": "tighten a brake cable", "relevant": ["brakes.md", "gears.md"] },
+  { "query": "how hot should the first firing be", "relevant": ["kiln.md"] },
+  { "query": "glazing pots", "relevant": ["glazes.md"] },
+  { "query": "why do my stitches loop", "relevant": ["sewing-machine.md"] },
+  { "query": "needles for jeans", "relevant": ["hems.md", "sewing-machine.md"] },
+  { "query": "sharpen a chisel", "relevant": ["sharpening.md"] },
+  { "query": "gluing leather", "relevant": ["glue.md"] },
+  { "query": "can I take a tool home", "relevant": ["borrowing.md"] },
+  { "query": "burned my hand", "relevant": ["first-aid.md"] },
+  { "query": "locking up at night", "relevant": ["opening-up.md"] }
+]
